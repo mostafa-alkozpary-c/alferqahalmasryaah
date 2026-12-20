@@ -1,0 +1,43 @@
+{
+  "name": "الفرقة المصرية - زفة وأفراح في الكويت",
+  "short_name": "الفرقة المصرية",
+  "description": "الفرقة المصرية في الكويت لإحياء الزفة المصرية وحفلات الأفراح والخطوبة والملجة وفقرة التنورة المصرية. للحجز والاستفسار: 65155328",
+  "lang": "ar-KW",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080a0f",
+  "theme_color": "#d4af37",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
