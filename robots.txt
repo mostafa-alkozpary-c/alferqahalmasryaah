@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://alferqahalmasryaah.com/sitemap.xml
+Sitemap: https://alferqahalmasryaah.vercel.app/sitemap.xml
 
 # AI / Modern Search Guidance
-# llms.txt: https://alferqahalmasryaah.com/llms.txt
+# llms.txt: https://alferqahalmasryaah.vercel.app/llms.txt

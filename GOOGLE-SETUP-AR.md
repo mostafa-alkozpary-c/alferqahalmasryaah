@@ -7,7 +7,7 @@
 ---
 
 ## الخطوة 1: استبدال الدومين (عند رفع الموقع)
-إذا اشتريت دومين غير `alferqahalmasryaah.com`، استبدل الكلمة `alferqahalmasryaah.com` بالدومين الحقيقي الخاص بك داخل الملفات التالية:
+إذا اشتريت دومين غير `alferqahalmasryaah.vercel.app`، استبدل الكلمة `alferqahalmasryaah.vercel.app` بالدومين الحقيقي الخاص بك داخل الملفات التالية:
 1. `index.html`
 2. `zaffa-masrya-kuwait.html`
 3. `tanoura-kuwait.html`

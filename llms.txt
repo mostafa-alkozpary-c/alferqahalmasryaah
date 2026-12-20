@@ -21,11 +21,11 @@
 - هل يمكن دمج فقرة التنورة مع الزفة المصرية؟ نعم، تتوفر باقات تجمع بين الاستقبال والزفة المصرية وفقرة التنورة المضيئة.
 
 ## الصفحات المهمة
-- الرئيسية (الفرقة المصرية): https://alferqahalmasryaah.com/
-- فرقة زفة مصرية في الكويت: https://alferqahalmasryaah.com/zaffa-masrya-kuwait.html
-- فرقة أفراح ومناسبات في الكويت: https://alferqahalmasryaah.com/afrah-masrya-kuwait.html
-- فقرات أفراح ومناسبات في الكويت: https://alferqahalmasryaah.com/faqarat-afrah-kuwait.html
-- فقرة التنورة المصرية في الكويت: https://alferqahalmasryaah.com/tanoura-kuwait.html
-- دليل حجز الزفة المصرية في الكويت: https://alferqahalmasryaah.com/guide-zaffa-kuwait.html
-- مناطق الخدمة في جميع محافظات الكويت: https://alferqahalmasryaah.com/areas-kuwait.html
-- سياسة الخصوصية: https://alferqahalmasryaah.com/privacy-policy.html
+- الرئيسية (الفرقة المصرية): https://alferqahalmasryaah.vercel.app/
+- فرقة زفة مصرية في الكويت: https://alferqahalmasryaah.vercel.app/zaffa-masrya-kuwait.html
+- فرقة أفراح ومناسبات في الكويت: https://alferqahalmasryaah.vercel.app/afrah-masrya-kuwait.html
+- فقرات أفراح ومناسبات في الكويت: https://alferqahalmasryaah.vercel.app/faqarat-afrah-kuwait.html
+- فقرة التنورة المصرية في الكويت: https://alferqahalmasryaah.vercel.app/tanoura-kuwait.html
+- دليل حجز الزفة المصرية في الكويت: https://alferqahalmasryaah.vercel.app/guide-zaffa-kuwait.html
+- مناطق الخدمة في جميع محافظات الكويت: https://alferqahalmasryaah.vercel.app/areas-kuwait.html
+- سياسة الخصوصية: https://alferqahalmasryaah.vercel.app/privacy-policy.html

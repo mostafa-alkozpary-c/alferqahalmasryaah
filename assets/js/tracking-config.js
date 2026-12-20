@@ -11,7 +11,7 @@ window.FERQA_CONFIG = {
   whatsappNumber: "96565155328",
 
   // ضع رابط الدومين الرسمي هنا بدون شرطة مائلة في النهاية
-  siteUrl: "https://alferqahalmasryaah.com",
+  siteUrl: "https://alferqahalmasryaah.vercel.app",
 
   // Google Tag Manager (مثال: "GTM-XXXXXXX") — اتركه فارغاً إذا لم يتم ربطه بعد
   gtmId: "",
