@@ -56,8 +56,24 @@
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://alferqahalmasryaah.com/assets/images/percussion-band.jpg</image:loc>
-      <image:title>فرقة أفراح مصرية في الكويت - الفرقة المصرية</image:title>
-      <image:caption>إيقاعات الطبلة والمزهر والدف من الفرقة المصرية لحفلات الكويت</image:caption>
+      <image:title>فرقة أفراح ومناسبات في الكويت - الفرقة المصرية</image:title>
+      <image:caption>إيقاعات الطبلة والمزهر والدف من الفرقة المصرية لحفلات الأفراح والمناسبات بالكويت</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alferqahalmasryaah.com/faqarat-afrah-kuwait.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://alferqahalmasryaah.com/assets/images/hero-zaffa.jpg</image:loc>
+      <image:title>فقرات أفراح ومناسبات في الكويت - الفرقة المصرية</image:title>
+      <image:caption>أقوى فقرات أفراح ومناسبات في الكويت تشمل الزفة المصرية والتنورة المضيئة واستقبال المعازيم</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://alferqahalmasryaah.com/assets/images/tanoura-show.jpg</image:loc>
+      <image:title>فقرة التنورة المصرية المضيئة ضمن فقرات الأفراح</image:title>
+      <image:caption>عرض التنورة المصرية المضيئة لحفلات الأفراح والمناسبات بالكويت</image:caption>
     </image:image>
   </url>
   <url>
