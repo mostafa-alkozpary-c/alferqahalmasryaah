@@ -12,9 +12,6 @@
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="format-detection" content="telephone=yes">
 
-  <!-- كود التحقق من Google Search Console: فعّل السطر التالي وضع الكود الحقيقي من جوجل -->
-  <!-- <meta name="google-site-verification" content="YOUR_SEARCH_CONSOLE_CODE"> -->
-
   <!-- الاستهداف الجغرافي لدولة الكويت -->
   <meta name="geo.region" content="KW">
   <meta name="geo.placename" content="Kuwait">
@@ -60,10 +57,11 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"></noscript>
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.min.css?v=3">
+  <link rel="stylesheet" href="assets/css/style.min.css?v=5">
 
   <!-- البيانات المنظمة Schema.org (JSON-LD) لمساعدة جوجل في فهم النشاط والظهور في النتائج الغنية -->
   <script type="application/ld+json">
@@ -90,7 +88,7 @@
         "about": { "@id": "https://alferqahalmasryaah.vercel.app/#organization" },
         "breadcrumb": { "@id": "https://alferqahalmasryaah.vercel.app/#breadcrumb" },
         "inLanguage": "ar-KW",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-21",
         "primaryImageOfPage": {
           "@type": "ImageObject",
           "url": "https://alferqahalmasryaah.vercel.app/assets/images/og-image.jpg",
@@ -122,6 +120,7 @@
           "height": 512
         },
         "telephone": "+96565155328",
+        "slogan": "فخامة الزفة والأفراح المصرية في الكويت",
         "priceRange": "$$",
         "genre": ["زفة مصرية", "زفة صعيدية", "موسيقى أفراح مصرية", "فلكلور مصري", "تنورة مصرية"],
         "knowsAbout": ["الفرقة المصرية", "فرقة زفة", "فرقة أفراح", "فرقة مناسبات", "فقرات أفراح", "زفة مصرية", "أفراح مصرية في الكويت", "فقرة التنورة المصرية", "فرقة طبلة ومزمار في الكويت", "زفة صعيدية", "طبالين مصريين للأفراح", "حفلات ملجة وخطوبة", "استقبال معازيم", "تنظيم دخول العروسين"],
@@ -152,6 +151,7 @@
         "contactPoint": {
           "@type": "ContactPoint",
           "telephone": "+96565155328",
+          "url": "https://alferqahalmasryaah.vercel.app/#contact",
           "contactType": "reservations",
           "areaServed": "KW",
           "availableLanguage": ["Arabic"]
@@ -206,6 +206,30 @@
                 "provider": { "@id": "https://alferqahalmasryaah.vercel.app/#organization" },
                 "areaServed": { "@type": "Country", "name": "الكويت" },
                 "description": "مجموعة متنوعة من فقرات الأفراح والمناسبات في الكويت تشمل الزفة المصرية الملكية، فقرة التنورة المضيئة، استقبال المعازيم، والطبلة والمزمار."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "فرقة طبلة ومزمار وزفة صعيدية",
+                "serviceType": "طبالين مصريين وفرقة طبلة ومزمار في الكويت",
+                "url": "https://alferqahalmasryaah.vercel.app/tabla-mizmar-kuwait.html",
+                "provider": { "@id": "https://alferqahalmasryaah.vercel.app/#organization" },
+                "areaServed": { "@type": "Country", "name": "الكويت" },
+                "description": "طبالون وعازفو دهول ومزمار بلدي ودف ومزهر محترفون لإحياء الزفة الصعيدية والشعبية في جميع محافظات الكويت."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "فرقة ملجة وخطوبة واستقبال معازيم",
+                "serviceType": "إحياء حفلات الملجة وعقد القران والخطوبة والاستقبالات",
+                "url": "https://alferqahalmasryaah.vercel.app/malja-khutuba-kuwait.html",
+                "provider": { "@id": "https://alferqahalmasryaah.vercel.app/#organization" },
+                "areaServed": { "@type": "Country", "name": "الكويت" },
+                "description": "تشكيلات مرنة وراقية لحفلات الملجة والخطوبة وعقد القران واستقبال الضيوف في بيوت وصالات وفنادق الكويت."
               }
             },
             {
@@ -379,6 +403,8 @@
       <li><a href="#faq">الأسئلة الشائعة</a></li>
       <li><a href="#contact">احجز موعدك الآن</a></li>
       <li><a href="zaffa-masrya-kuwait.html">فرقة زفة مصرية بالكويت</a></li>
+      <li><a href="tabla-mizmar-kuwait.html">فرقة طبلة ومزمار وزفة صعيدية</a></li>
+      <li><a href="malja-khutuba-kuwait.html">فرقة ملجة وخطوبة واستقبال</a></li>
       <li><a href="afrah-masrya-kuwait.html">فرقة أفراح ومناسبات</a></li>
       <li><a href="faqarat-afrah-kuwait.html">فقرات أفراح ومناسبات</a></li>
       <li><a href="tanoura-kuwait.html">فقرة التنورة بالكويت</a></li>
@@ -724,26 +750,32 @@
           <article class="area-card">
             <h3>محافظة العاصمة</h3>
             <p>مدينة الكويت، شرق، الدسمة، الدعية، الشامية، كيفان، الخالدية، العديلية، الفيحاء، النزهة، القادسية، المنصورية، وجميع فنادق العاصمة.</p>
+            <a href="areas-kuwait.html#capital" class="area-card-link">خدماتنا في العاصمة</a>
           </article>
           <article class="area-card">
             <h3>محافظة حولي</h3>
             <p>حولي، السالمية، الجابرية، بيان، مشرف، سلوى، الرميثية، الشعب، ميدان حولي، حطين، الزهراء، الشهداء، السلام والصديق.</p>
+            <a href="areas-kuwait.html#hawalli" class="area-card-link">خدماتنا في حولي والسالمية</a>
           </article>
           <article class="area-card">
             <h3>محافظة الفروانية</h3>
             <p>الفروانية، خيطان، الرقعي، الأندلس، العارضية، الفردوس، صباح الناصر، إشبيلية، جليب الشيوخ، العمرية والرحاب.</p>
+            <a href="areas-kuwait.html#farwaniya" class="area-card-link">خدماتنا في الفروانية</a>
           </article>
           <article class="area-card">
             <h3>محافظة مبارك الكبير</h3>
             <p>مبارك الكبير، صباح السالم، القرين، العدان، القصور، المسيلة، أبو فطيرة، الفنيطيس، المسايل وضاحية صباح السالم.</p>
+            <a href="areas-kuwait.html#mubarak-al-kabeer" class="area-card-link">خدماتنا في مبارك الكبير</a>
           </article>
           <article class="area-card">
             <h3>محافظة الأحمدي</h3>
             <p>الأحمدي، الفحيحيل، المنقف، أبو حليفة، الفنطاس، المهبولة، العقيلة، الرقة، هدية، الصباحية، صباح الأحمد وشاليهات الخيران وبنيدر.</p>
+            <a href="areas-kuwait.html#ahmadi" class="area-card-link">خدماتنا في الأحمدي والشاليهات</a>
           </article>
           <article class="area-card">
             <h3>محافظة الجهراء</h3>
             <p>الجهراء، القصر، الواحة، العيون، تيماء، النسيم، سعد العبدالله، الصليبية، النعيم وجميع قاعات وصالات الجهراء.</p>
+            <a href="areas-kuwait.html#jahra" class="area-card-link">خدماتنا في الجهراء</a>
           </article>
         </div>
         <div style="text-align:center; margin-top:28px; display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
@@ -943,6 +975,8 @@
           <h3>خدمات متخصصة</h3>
           <ul>
             <li><a href="zaffa-masrya-kuwait.html">فرقة زفة مصرية في الكويت</a></li>
+            <li><a href="tabla-mizmar-kuwait.html">فرقة طبلة ومزمار وزفة صعيدية</a></li>
+            <li><a href="malja-khutuba-kuwait.html">فرقة ملجة وخطوبة واستقبال</a></li>
             <li><a href="afrah-masrya-kuwait.html">فرقة أفراح ومناسبات</a></li>
             <li><a href="faqarat-afrah-kuwait.html">فقرات أفراح ومناسبات</a></li>
             <li><a href="tanoura-kuwait.html">فقرة التنورة المصرية</a></li>

@@ -9,7 +9,6 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="format-detection" content="telephone=yes">
-  <!-- <meta name="google-site-verification" content="YOUR_SEARCH_CONSOLE_CODE"> -->
   <meta name="geo.region" content="KW">
   <meta name="geo.placename" content="Kuwait">
   <meta name="language" content="Arabic">
@@ -33,7 +32,7 @@
   <meta property="og:image:alt" content="طبلة ودف ومزهر الفرقة المصرية لحفلات الأفراح بالكويت">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="فرقة أفراح مصرية في الكويت | الفرقة المصرية | 65155328">
+  <meta name="twitter:title" content="فرقة أفراح ومناسبات في الكويت | الفرقة المصرية | 65155328">
   <meta name="twitter:description" content="إحياء الأفراح والملجة والخطوبة واستقبال المعازيم في كل محافظات الكويت. اتصل أو واتساب: 65155328">
   <meta name="twitter:image" content="https://alferqahalmasryaah.vercel.app/assets/images/percussion-band.jpg">
   <meta name="twitter:image:alt" content="طبلة ودف ومزهر الفرقة المصرية لحفلات الأفراح بالكويت">
@@ -47,13 +46,39 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.min.css?v=3">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="assets/css/style.min.css?v=5">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://alferqahalmasryaah.vercel.app/#website",
+        "url": "https://alferqahalmasryaah.vercel.app/",
+        "name": "الفرقة المصرية",
+        "inLanguage": "ar-KW"
+      },
+      {
+        "@type": ["EntertainmentBusiness", "MusicGroup"],
+        "@id": "https://alferqahalmasryaah.vercel.app/#organization",
+        "name": "الفرقة المصرية",
+        "url": "https://alferqahalmasryaah.vercel.app/",
+        "telephone": "+96565155328",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://alferqahalmasryaah.vercel.app/assets/images/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KW",
+          "addressRegion": "الكويت"
+        }
+      },
       {
         "@type": "WebPage",
         "@id": "https://alferqahalmasryaah.vercel.app/afrah-masrya-kuwait.html#webpage",
@@ -64,7 +89,7 @@
         "about": { "@id": "https://alferqahalmasryaah.vercel.app/#organization" },
         "breadcrumb": { "@id": "https://alferqahalmasryaah.vercel.app/afrah-masrya-kuwait.html#breadcrumb" },
         "inLanguage": "ar-KW",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-21",
         "primaryImageOfPage": {
           "@type": "ImageObject",
           "url": "https://alferqahalmasryaah.vercel.app/assets/images/percussion-band.jpg",
@@ -166,6 +191,7 @@
           <li><a href="zaffa-masrya-kuwait.html">زفة مصرية</a></li>
           <li><a href="tanoura-kuwait.html">فقرة التنورة</a></li>
           <li><a href="afrah-masrya-kuwait.html" aria-current="page">حفلات الأفراح</a></li>
+          <li><a href="faqarat-afrah-kuwait.html">فقرات أفراح</a></li>
           <li><a href="./#contact">احجز الآن</a></li>
         </ul>
       </nav>
@@ -182,8 +208,11 @@
     <ul>
       <li><a href="./">الصفحة الرئيسية</a></li>
       <li><a href="zaffa-masrya-kuwait.html">زفة مصرية في الكويت</a></li>
+      <li><a href="tabla-mizmar-kuwait.html">فرقة طبلة ومزمار وزفة صعيدية</a></li>
+      <li><a href="malja-khutuba-kuwait.html">فرقة ملجة وخطوبة واستقبال</a></li>
       <li><a href="tanoura-kuwait.html">فقرة التنورة المصرية</a></li>
       <li><a href="afrah-masrya-kuwait.html">حفلات الأفراح والملجة</a></li>
+      <li><a href="faqarat-afrah-kuwait.html">فقرات أفراح ومناسبات</a></li>
       <li><a href="guide-zaffa-kuwait.html">دليل حجز الزفة المصرية</a></li>
       <li><a href="areas-kuwait.html">مناطق الخدمة بالكويت</a></li>
       <li><a href="./#packages">الباقات</a></li>
@@ -245,7 +274,7 @@
         <div class="features-grid">
           <article class="feature-card">
             <h3>حفلات الملجة والخطوبة</h3>
-            <p>تشكيل أنيق ومتوازن يضيف لمسة فرح مصرية راقية بالطبلة والدف والمزهر دون ازدحام، مثالي للبيوت والصالات المتوسطة.</p>
+            <p>تشكيل أنيق ومتوازن يضيف لمسة فرح مصرية راقية بالطبلة والدف والمزهر دون ازدحام، مثالي للبيوت والصالات المتوسطة. <a href="malja-khutuba-kuwait.html" class="service-link">تفاصيل حفلات الملجة والاستقبال</a></p>
           </article>
           <article class="feature-card">
             <h3>استقبال المعازيم والضيوف</h3>
@@ -265,6 +294,16 @@
 
     <section class="section">
       <div class="container prose">
+        <h2>الآلات والإيقاعات التي تعتمد عليها فرقة الأفراح المصرية</h2>
+        <p>يجمع عازفو وطبالو <strong>الفرقة المصرية</strong> بين الإتقان الموسيقي والحماس المنظم ليناسب ذوق العائلات في الكويت، وتشمل تشكيلتنا:</p>
+        <ul>
+          <li><strong>الطبلة المصرية والدهول:</strong> لإيقاعات الزفة الكلاسيكية والشعبية التي تحرك أجواء الحفل وتضبط مسيرة دخول العروسين.</li>
+          <li><strong>المزمار البلدي الصعيدي:</strong> لإحياء الزفة الصعيدية والفقرات الحماسية في قاعات الأفراح والشاليهات والمزارع.</li>
+          <li><strong>الدف والمزهر المصري:</strong> لإضفاء لمسة شرقية دافئة عند استقبال المعازيم وفي حفلات الملجة وعقد القران.</li>
+          <li><strong>عرض التنورة المضيئة:</strong> خيار إضافي متكامل يمنح مناسبتك فقرة بصرية مبهرة وتفاعلاً عائلياً استثنائياً.</li>
+        </ul>
+        <p>يمكنك مقارنة كل الفقرات في صفحة <a href="faqarat-afrah-kuwait.html" class="service-link">فقرات أفراح ومناسبات في الكويت</a> أو مراجعة <a href="guide-zaffa-kuwait.html" class="service-link">دليل حجز الزفة المصرية</a> لاختيار التشكيل الأنسب لموقع حفلك.</p>
+
         <h2>أسئلة شائعة عن حفلات الأفراح</h2>
         <div class="faq-list" style="margin-top:18px;">
           <details class="faq-item" open>
@@ -311,6 +350,8 @@
           <ul>
             <li><a href="./">الرئيسية</a></li>
             <li><a href="zaffa-masrya-kuwait.html">فرقة زفة مصرية في الكويت</a></li>
+            <li><a href="tabla-mizmar-kuwait.html">فرقة طبلة ومزمار</a></li>
+            <li><a href="malja-khutuba-kuwait.html">ملجة وخطوبة واستقبال</a></li>
             <li><a href="faqarat-afrah-kuwait.html">فقرات أفراح ومناسبات</a></li>
             <li><a href="tanoura-kuwait.html">فقرة التنورة المصرية</a></li>
             <li><a href="guide-zaffa-kuwait.html">دليل حجز الزفة</a></li>

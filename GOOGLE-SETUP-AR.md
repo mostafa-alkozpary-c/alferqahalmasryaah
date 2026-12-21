@@ -12,27 +12,30 @@
 2. `zaffa-masrya-kuwait.html`
 3. `tanoura-kuwait.html`
 4. `afrah-masrya-kuwait.html`
-5. `guide-zaffa-kuwait.html`
-6. `areas-kuwait.html`
-7. `privacy-policy.html`
-8. `sitemap.xml`
-9. `robots.txt`
-10. `llms.txt`
-11. `assets/js/tracking-config.js`
+5. `faqarat-afrah-kuwait.html`
+6. `tabla-mizmar-kuwait.html`
+7. `malja-khutuba-kuwait.html`
+8. `guide-zaffa-kuwait.html`
+9. `areas-kuwait.html`
+10. `privacy-policy.html`
+11. `sitemap.xml`
+12. `robots.txt`
+13. `llms.txt`
+14. `assets/js/tracking-config.js`
 
 ---
 
 ## الخطوة 2: ربط الموقع مع Google Search Console (لأرشفة جوجل)
+> تم بالفعل إضافة ملف التحقق `google07e4cf35f493485c.html` في جذر الموقع، لذلك يمكنك تفعيل التحقق مباشرة بطريقة **HTML file** من Search Console.
+
 1. افتح: https://search.google.com/search-console
-2. أضف رابط موقعك (URL prefix أو Domain).
-3. اختر طريقة التحقق عبر **HTML tag**.
-4. داخل `<head>` في `index.html` (وباقي الصفحات إن لزم)، أزل علامات التعليق `<!--` و `-->` عن سطر `google-site-verification` وضع الكود الحقيقي مكان `YOUR_SEARCH_CONSOLE_CODE`.
-5. ارفع التعديل، ثم اضغط **Verify** في Search Console.
-6. من القائمة الجانبية ادخل على **Sitemaps** وأرسل:
+2. أضف رابط موقعك: `https://alferqahalmasryaah.vercel.app/` (URL prefix).
+3. اضغط **Verify** لتأكيد الملكية عبر ملف HTML المرفوع مسبقاً.
+4. من القائمة الجانبية ادخل على **Sitemaps** وأرسل:
    ```
    sitemap.xml
    ```
-7. استخدم أداة **URL Inspection** وأدخل رابط الصفحة الرئيسية واضغط **Request Indexing** لتسريع الأرشفة.
+5. استخدم أداة **URL Inspection** وأدخل رابط الصفحة الرئيسية وأهم الصفحات واضغط **Request Indexing** لتسريع الأرشفة.
 
 ---
 
@@ -87,5 +90,7 @@ conversions: {
 - صفحة `/zaffa-masrya-kuwait.html` لمجموعة إعلانات **"فرقة زفة / زفة مصرية الكويت"**.
 - صفحة `/afrah-masrya-kuwait.html` لمجموعة إعلانات **"فرقة أفراح / فرقة مناسبات / ملجة واستقبال"**.
 - صفحة `/faqarat-afrah-kuwait.html` لمجموعة إعلانات **"فقرات أفراح ومناسبات"**.
+- صفحة `/tabla-mizmar-kuwait.html` لمجموعة إعلانات **"فرقة طبلة ومزمار / زفة صعيدية / طبالين مصريين الكويت"**.
+- صفحة `/malja-khutuba-kuwait.html` لمجموعة إعلانات **"فرقة ملجة / خطوبة / استقبال معازيم الكويت"**.
 - صفحة `/tanoura-kuwait.html` لمجموعة إعلانات **"فقرة التنورة الكويت"**.
 هذا يرفع **نقاط الجودة (Quality Score)** في جوجل ويخفض تكلفة النقرة!
